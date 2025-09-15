@@ -1,0 +1,114 @@
+body{
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    min-height: 100vh;
+    background-color: hsl(204, 43%, 93%);
+}
+.container{
+    width: 800px;
+    border-radius:12px;
+    display: flex;
+    flex-direction: column;
+    background: white;
+}
+.join{
+    padding: 30px 50px;
+}
+.join h1{
+    margin-top: 10px;
+    font-size: 44px;
+    color: hsl(179, 62%, 43%);
+}
+.join h3{
+    font-size: 32px;
+    color: hsl(71, 73%, 54%);
+}
+.join p{
+    font-size: 23px;
+    color: hsl(218, 22%, 67%);
+}
+.grids{
+    display: grid;
+    grid-template-columns: repeat(2,1fr);
+    color: hsl(204, 43%, 93%);
+    border-radius: 0px 0px 12px 12px;
+}
+.grid1{
+    background:  hsl(179, 62%, 43%);
+    padding: 40px;
+}
+.grid2{
+    background:  hsl(179, 62%, 53%);
+    padding: 40px;
+}
+.grid1 h2,.grid2 h2{
+    text-transform: capitalize;
+    font-size: 30px;
+}
+.amt{
+    display: flex;
+    align-items: center;
+    justify-content:start;
+    gap: 10px;
+    font-size: 20px;
+    margin: -20px 0;    
+}
+.amt h1{
+    color: white;
+}
+.grid1 p{
+    font-size: 23px;
+}
+.grid1 button{
+    width: 100%;
+    box-shadow:  4px 3px 8px hsl(218, 22%, 67%);
+    background: hsl(71, 73%, 54%);
+    color: white;
+    height: 54px;
+    margin-top: 20px;
+    border: none;
+    border-radius: 8px;
+    font-size: 22px;
+    padding: 10px;
+    margin-bottom: 10px;
+}
+.grid2 p{
+    font-size: 22px;
+    margin-bottom: -15px;
+}
+@media(max-width:375px){
+  .container{
+    width: 100%;
+    flex-direction: column;
+    display: flex;
+  }
+  .join,.grid1,.grid2{
+    padding: 10px 20px;
+    }
+  .join h1{
+    font-size: 24px;
+  }
+  .join h3,.amt,.grid2 p{
+    font-size: 18px;
+  }
+  .join p{
+    font-size: 18px;
+    line-height: 1.5;
+  }
+  .grids{
+    grid-template-columns: repeat(1,1fr);
+  } 
+  .grid1 h2,.grid2 h2{
+    font-size: 20px;
+  }
+  .amt p{
+    font-size: 16px;
+  }
+  .grid1 p,.grid1 button{
+    font-size: 20px;
+  }
+  .grid2{
+    padding-bottom: 20px;
+  }
+}
